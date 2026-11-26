@@ -80,7 +80,7 @@ typedef int kSemaphore_t; // Kernel semaphore cookie
 #define PIN_DC   2
 #define PIN_BL   21
 
-#define LCD_MADCTL 0x60
+#define LCD_MADCTL 0x20
 
 #define SY_STACK_FILL   0xC5C5C5C5
 #define SY_STACK_CANARY 0x5A4E7D09
